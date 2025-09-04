@@ -14,7 +14,6 @@ from PIL import Image
 import uuid
 import logging
 
-# Configure logging
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
